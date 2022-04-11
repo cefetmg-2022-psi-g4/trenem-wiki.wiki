@@ -1,11 +1,10 @@
-Grupo de TCC de INFORMÁTICA
+Grupo 4 do TCC de INF-3A
 
-Projeto: 
-- Duolingo do Enem (EnemLingo)
+# Duolingo do Enem (EnemLingo)
 
 Participantes: 
--Enzo de Souza
--Gabriel Guimarães
--Gabriel Lucas
--Hélio André
--Matheus Gaston
+* Enzo de Souza
+* Gabriel Guimarães
+* Gabriel Lucas
+* Hélio André
+* Matheus Gaston
