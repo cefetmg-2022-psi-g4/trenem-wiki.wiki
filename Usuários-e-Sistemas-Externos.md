@@ -1,0 +1,1 @@
+> Estudante: Indivíduo cadastrado, que tem a intenção de praticar seus conhecimentos no app.
