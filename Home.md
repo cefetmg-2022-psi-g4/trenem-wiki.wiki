@@ -10,6 +10,7 @@
 * Gabriel Lucas
 * Helio Antunes
 * Matheus Gaston
+* João Vitor Lopes
 
 **Orientador(a):** Prof. Luciana
 
