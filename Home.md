@@ -8,7 +8,7 @@
 * Enzo de Souza
 * Gabriel Guimarães
 * Gabriel Lucas
-* Hélio André
+* Helio Antunes
 * Matheus Gaston
 
 **Orientador(a):** Prof. Luciana
