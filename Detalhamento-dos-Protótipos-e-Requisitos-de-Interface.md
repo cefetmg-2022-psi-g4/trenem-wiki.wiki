@@ -4,11 +4,17 @@
 > Esboço da interface [nome da interface I]
 
 **Campos**
-
+|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
+|:-:|:-|:-|:-|:-|:-|
+| 1 | | ||||
+| 2 | ...  | ...  | ...  | ...  | ...  |
 
 
 **Comandos**
-
+|#| Nome | Ação |Restrições|
+|:-:|:-|:-|:-|
+| 1 | | ||
+| 2 | ...  | ...  | ...  |
 
 
 
