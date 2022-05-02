@@ -6,8 +6,8 @@
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
-| 1 | | ||||
-| 2 | ...  | ...  | ...  | ...  | ...  |
+| 1 | Nome | Nome completo do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 40 caracteres. |
+| 2 | Email | ...  | ...  | ...  | ...  |
 
 
 **Comandos**
