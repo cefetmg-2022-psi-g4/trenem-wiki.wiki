@@ -9,6 +9,7 @@
 | 1 | Nome | Nome completo do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 40 caracteres. |
 | 2 | Email |  Email completo do solicitante | Caracteres alfanuméricos  | Texto  |  Campo de preenchimento obrigatório, máximo 40 caracteres no formato email|
 | 3 | Senha | Senha do solicitante| Caracteres alfanuméricos|Texto |Campo de preenchimento obrigatório, mínimo 8 caracteres, incluindo número e caracter especial. |
+| 4 | Foto | Foto do solicitante| Image|Image |Campo de preenchimento não obrigatório, máximo 16MB |
 
 **Comandos**
 |#| Nome | Ação |Restrições|
@@ -60,6 +61,7 @@
 | 1 | Nome | Nome completo do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 40 caracteres. |
 | 2 | Email |  Email completo do solicitante | Caracteres alfanuméricos  | Texto  |  Campo de preenchimento obrigatório, máximo 40 caracteres no formato email|
 | 3 | Senha | Senha do solicitante| Caracteres alfanuméricos|Texto |Campo de preenchimento obrigatório, mínimo 8 caracteres, incluindo número e caracter especial. |
+| 4 | Foto | Foto do solicitante| Image|Image |Campo de preenchimento não obrigatório, máximo 16MB |
 
 
 **Comandos**
