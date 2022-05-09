@@ -148,3 +148,20 @@
 |#| Nome | Ação |Restrições|
 |:-:|:-|:-|:-|
 | 1 |- | -|-|
+
+# Interface de usuário [Tela de Revisão]
+
+**Leiaute sugerido**
+> Esboço da interface [Tela de Revisão]
+
+**Campos**
+|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
+|:-:|:-|:-|:-|:-|:-|
+| 1 | - |- |  - |-  | - |
+
+**Comandos**
+|#| Nome | Ação |Restrições|
+|:-:|:-|:-|:-|
+| 1 |Próxima | Ir à próxima questão|Não se aplica|
+| 2 | Voltar  | Voltar à questão anterior  | Não se aplica |
+| 3 | Finalizar  | Finalizar a revisão  | Não se aplica |
