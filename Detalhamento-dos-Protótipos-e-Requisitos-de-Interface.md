@@ -67,25 +67,6 @@
 | 1 |Abrir Menu de Conta | Ao clicar no botão aparecerá um menu com botões para as interfaces: Tela do Usuário, Tela de Amizades, Tela de Rank. E botão para logout.|Não se aplica|
 | 2 | Botões de Jogos  | Ao clicar no botão direciona para tela do jogo escolhido  | Não se aplica |
 
-# Interface de usuário [Tela do Usuário]
-
-**Leiaute sugerido**
-> ![image](https://user-images.githubusercontent.com/69865140/168480321-424f0b00-3a48-45f4-9203-9123cf671fb7.png)
-
-**Campos**
-|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
-|:-:|:-|:-|:-|:-|:-|
-| 1 | Nome | Nome completo do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 40 caracteres. |
-| 2 | Email |  Email completo do solicitante | Caracteres alfanuméricos  | Texto  |  Campo de preenchimento obrigatório, máximo 40 caracteres no formato email|
-| 3 | Senha | Senha do solicitante| Caracteres alfanuméricos|Texto |Campo de preenchimento obrigatório, mínimo 8 caracteres, incluindo número e caracter especial. |
-| 4 | Foto | Foto do solicitante| Image|Image |Campo de preenchimento não obrigatório, máximo 16MB |
-
-
-**Comandos**
-|#| Nome | Ação |Restrições|
-|:-:|:-|:-|:-|
-| 1 |Editar | Editar os dados da conta abrindo um modal para a inserção dos novos dados.|Respeitando as restrições dos campos|
-
 # Interface de usuário [Tela de Jogo]
 
 **Leiaute sugerido**
@@ -119,6 +100,43 @@
 | 2 | Voltar  | Voltar à questão anterior  | Não se aplica |
 | 3 | Finalizar  | Finalizar o jogo e retornar os pontos  | Não se aplica |
 
+# Interface de usuário [Tela de Revisão]
+
+**Leiaute sugerido**
+> ![image](https://user-images.githubusercontent.com/69865140/168478643-d631212e-0950-4107-b111-50b766372a62.png)
+
+
+**Campos**
+|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
+|:-:|:-|:-|:-|:-|:-|
+| 1 | - |- |  - |-  | - |
+
+**Comandos**
+|#| Nome | Ação |Restrições|
+|:-:|:-|:-|:-|
+| 1 |Próxima | Ir à próxima questão|Não se aplica|
+| 2 | Voltar  | Voltar à questão anterior  | Não se aplica |
+| 3 | Finalizar  | Finalizar a revisão  | Não se aplica |
+
+# Interface de usuário [Tela do Usuário]
+
+**Leiaute sugerido**
+> ![image](https://user-images.githubusercontent.com/69865140/168480321-424f0b00-3a48-45f4-9203-9123cf671fb7.png)
+
+**Campos**
+|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
+|:-:|:-|:-|:-|:-|:-|
+| 1 | Nome | Nome completo do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 40 caracteres. |
+| 2 | Email |  Email completo do solicitante | Caracteres alfanuméricos  | Texto  |  Campo de preenchimento obrigatório, máximo 40 caracteres no formato email|
+| 3 | Senha | Senha do solicitante| Caracteres alfanuméricos|Texto |Campo de preenchimento obrigatório, mínimo 8 caracteres, incluindo número e caracter especial. |
+| 4 | Foto | Foto do solicitante| Image|Image |Campo de preenchimento não obrigatório, máximo 16MB |
+
+
+**Comandos**
+|#| Nome | Ação |Restrições|
+|:-:|:-|:-|:-|
+| 1 |Editar | Editar os dados da conta abrindo um modal para a inserção dos novos dados.|Respeitando as restrições dos campos|
+
 # Interface de usuário [Tela de Amizade]
 
 **Leiaute sugerido**
@@ -150,21 +168,3 @@
 |#| Nome | Ação |Restrições|
 |:-:|:-|:-|:-|
 | 1 |- | -|-|
-
-# Interface de usuário [Tela de Revisão]
-
-**Leiaute sugerido**
-> ![image](https://user-images.githubusercontent.com/69865140/168478643-d631212e-0950-4107-b111-50b766372a62.png)
-
-
-**Campos**
-|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
-|:-:|:-|:-|:-|:-|:-|
-| 1 | - |- |  - |-  | - |
-
-**Comandos**
-|#| Nome | Ação |Restrições|
-|:-:|:-|:-|:-|
-| 1 |Próxima | Ir à próxima questão|Não se aplica|
-| 2 | Voltar  | Voltar à questão anterior  | Não se aplica |
-| 3 | Finalizar  | Finalizar a revisão  | Não se aplica |
