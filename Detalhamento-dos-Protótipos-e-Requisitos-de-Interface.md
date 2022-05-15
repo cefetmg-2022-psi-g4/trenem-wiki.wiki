@@ -39,8 +39,7 @@
 # Interface de usuário [Tela Principal]
 
 **Leiaute sugerido**
-> 
-
+> ![image](https://user-images.githubusercontent.com/69865140/168481057-acab34fd-d27b-4090-928c-015c57991be9.png)
 
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
@@ -125,7 +124,7 @@
 # Interface de usuário [Tela de Ranks]
 
 **Leiaute sugerido**
-> Esboço da interface [Tela de Ranks]
+> ![image](https://user-images.githubusercontent.com/69865140/168481774-67399b66-e609-465b-a2f1-332142c4fba9.png)
 
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
