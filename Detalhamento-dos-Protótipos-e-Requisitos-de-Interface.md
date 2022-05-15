@@ -37,7 +37,9 @@
 # Interface de usuário [Tela Inicial]
 
 **Leiaute sugerido**
-> Esboço da interface [Tela Inicial]
+> 
+![image](https://user-images.githubusercontent.com/69865140/168478431-72d4e748-fef3-441a-b81c-c5b1548a2d2c.png)
+
 
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
