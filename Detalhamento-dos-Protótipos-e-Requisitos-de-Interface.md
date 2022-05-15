@@ -1,3 +1,18 @@
+# Interface de usuário [Tela Inicial]
+
+**Leiaute sugerido**
+> ![image](https://user-images.githubusercontent.com/69865140/168478431-72d4e748-fef3-441a-b81c-c5b1548a2d2c.png)
+
+**Campos**
+|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
+|:-:|:-|:-|:-|:-|:-|
+| 1 | Obter uma conta | Opções para acessar uma conta entre logar ou cadastrar | Logar ou Cadastrar  | Radio Button |  Campo obrigatório.|
+
+**Comandos**
+|#| Nome | Ação |Restrições|
+|:-:|:-|:-|:-|
+| 1 |- | -|-|
+
 # Interface de usuário [Cadastro de Conta]
 
 **Leiaute sugerido**
@@ -130,21 +145,6 @@
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
 | 1 | Tipo de Rank | Opções para ver ranks entre amizade ou globais | Amigos ou Global  | Radio Button |  Campo inicialmente definido como Amigos.|
-
-**Comandos**
-|#| Nome | Ação |Restrições|
-|:-:|:-|:-|:-|
-| 1 |- | -|-|
-
-# Interface de usuário [Tela Inicial]
-
-**Leiaute sugerido**
-> ![image](https://user-images.githubusercontent.com/69865140/168478431-72d4e748-fef3-441a-b81c-c5b1548a2d2c.png)
-
-**Campos**
-|#| Nome | Descrição | Valores válidos | Tipo |Restrições|
-|:-:|:-|:-|:-|:-|:-|
-| 1 | Obter uma conta | Opções para acessar uma conta entre logar ou cadastrar | Logar ou Cadastrar  | Radio Button |  Campo obrigatório.|
 
 **Comandos**
 |#| Nome | Ação |Restrições|
