@@ -74,7 +74,9 @@
 # Interface de usuário [Tela de Jogo]
 
 **Leiaute sugerido**
-> Esboço da interface [Tela de Jogo]
+> 
+
+
 
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
@@ -90,7 +92,7 @@
 # Interface de usuário [Tela de Questões]
 
 **Leiaute sugerido**
-> Esboço da interface [Tela de Questões]
+> ![image](https://user-images.githubusercontent.com/69865140/168478495-575e761f-e3de-4b31-aeb0-8f059d6db645.png)
 
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
