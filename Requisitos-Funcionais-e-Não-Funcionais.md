@@ -7,7 +7,6 @@
 | 2 | RF02 - Gestão de Jogos  | O sistema deve permitir que um usuário acesse modos de jogo para praticar habilidades e conteúdos para os vestibulares tipo Enem.  |
 | 3 | RF03 - Notificações diárias  |   |
 | 4 | RF04 - Gestão de Amizades  | O sistema deve permitir que um usuário peça e aceite pedidos de amizade de outros usuários. Assim, podendo observar a pontuação dos outros.  |
-| 5 | ...  | ...  |
 
 # Requisitos Não-Funcionais
 
@@ -17,4 +16,3 @@
 | 2 | RNF02 - Disponibilidade  | O sistema deve ter 99% de disponibilidade.  |
 | 3 | RNF03 - Responsividade  | O sistema deve apresentar um design responsivo nas interfaces gráficas.  |
 | 4 | RNF04 - Criptografia  | O sistema deve criptografar os dados dos usuários.  |
-| 5 | ...  | ...  |
