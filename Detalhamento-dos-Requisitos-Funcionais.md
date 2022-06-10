@@ -11,7 +11,7 @@
 | 5 | CSU05 - Jogar o modo Versus | Um estudante convida um amigo a jogar contra ela a um mesmo modo de jogo. |
 | 6 | CSU06 - Olhar o Ranking | Um estudante tem acesso a um ranking global e de amizades baseado na sua precisão de acertos. |
 
-## Detalhamento Essencial do Caso de uso <Jogar e Revisar>
+## Detalhamento Essencial do Caso de uso - **Jogar e Revisar**
 
 > Precondições: O estudante deve estar autenticado a uma conta.
 
@@ -27,23 +27,7 @@
 > 2. a O estudante sai do questionário e fica salvo no dispositivo as questões marcadas para quando ele voltar;
 > 4. a O estudante sai e não vê a revisão;
 
-## Detalhamento Essencial do Caso de uso <Jogar e Revisar>
-
-> Precondições: O estudante deve estar autenticado a uma conta.
-
-> Fluxo normal:
-> 1. O estudante escolhe um dos modos de jogo disponíveis;
-> 2. O estudante joga escolhendo as respostas da questões que foi dadas a ele;
-> 3. O estudante termina e vê a revisão das suas escolhas;
-> 4. O estudante retorna a tela principal;
-
-> Extensões:
-> 1. a Caso o estudante escolhe um modo de jogo que precise de configurações dele, ele escolhe-as pela sua preferência;
-> 1. b O estudante não escolhe um jogo disponível;
-> 2. a O estudante sai do questionário e fica salvo no dispositivo as questões marcadas para quando ele voltar;
-> 4. a O estudante sai e não vê a revisão;
-
-## Detalhamento Essencial do Caso de uso <Cadastrar>
+## Detalhamento Essencial do Caso de uso - **Cadastrar**
 
 > Precondições: Nenhuma.
 
@@ -59,7 +43,7 @@
 > 3. b Se a senha não seguir o padrão exigido pelo aplicativo, pedir nova senha;
 > 3. c Se o nome de usuário já existir, pedir novo nome de usuário;
 
-## Detalhamento Essencial do Caso de uso <Alterar os Dados>
+## Detalhamento Essencial do Caso de uso - **Alterar os Dados**
 
 > Precondições: O estudante deve estar autenticado a uma conta.
 
@@ -75,7 +59,7 @@
 > 2. b Se o Estudante quiser alterar a foto de seu perfil, ele deve realizar o upload da foto na tela de alterar os dados;
 > 4. a Se a senha informada é incorreta, os dados modificados não são salvos e o Estudante deve fornecer a sua senha novamente;
 
-## Detalhamento Essencial do Caso de uso <Gerenciar Amizades>
+## Detalhamento Essencial do Caso de uso - **Gerenciar Amizades**
 
 > Precondições: O estudante deve estar autenticado a uma conta.
 
@@ -89,7 +73,7 @@
 > 2. b O Estudante poderá recusar pedido feitos a ele;
 > 3. a O outro Estudante poderá recusar o pedido; 
 
-## Detalhamento Essencial do Caso de uso <Jogar o modo Versus>
+## Detalhamento Essencial do Caso de uso - **Jogar o modo Versus**
 
 > Precondições: O estudante deve estar autenticado a uma conta.
 
@@ -108,7 +92,7 @@
 > 6. a O modo versus só terminará caso os dois finalizem a prova ou, se houver, o tempo limite for excedido;
 > 7. a Caso o estudante dono da sala saia da mesma, a posse é transferida para quem permanecer na sala;
 
-## Detalhamento Essencial do Caso de uso <Olhar o Ranking>
+## Detalhamento Essencial do Caso de uso - **Olhar o Ranking**
 
 > Precondições: O estudante deve estar autenticado a uma conta.
 
