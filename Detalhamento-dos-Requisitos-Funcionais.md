@@ -22,10 +22,10 @@
 > 4. O estudante retorna a tela principal;
 
 > Extensões:
-> 1.a Caso o estudante escolhe um modo de jogo que precise de configurações dele, ele escolhe-as pela sua preferência;
-> 1.b O estudante não escolhe um jogo disponível;
-> 2.a O estudante sai do questionário e fica salvo no dispositivo as questões marcadas para quando ele voltar;
-> 4.a O estudante sai e não vê a revisão;
+> 1. a Caso o estudante escolhe um modo de jogo que precise de configurações dele, ele escolhe-as pela sua preferência;
+> 1. b O estudante não escolhe um jogo disponível;
+> 2. a O estudante sai do questionário e fica salvo no dispositivo as questões marcadas para quando ele voltar;
+> 4. a O estudante sai e não vê a revisão;
 
 ## Detalhamento Essencial do Caso de uso <Jogar e Revisar>
 
