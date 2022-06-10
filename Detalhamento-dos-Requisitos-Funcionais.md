@@ -8,7 +8,7 @@
 | 2 | CSU02 - Cadastrar | Um estudante cadastra uma conta no app. |
 | 3 | CSU03 - Alterar os Dados | Um estudante altera seus dados da sua conta. |
 | 4 | CSU04 - Gerenciar Amizades | Um estudante realiza pedidos ou cancela amizades com outros estudantes cadastrados. |
-| 5 | CSU05 - Jogar o modo Versus | Um estudante convida um amigo a jogar contra ela a um mesmo modo de jogo. |
+| 5 | CSU05 - Jogar o modo Versus | Um estudante convida um amigo a jogar contra ela de um mesmo modo de jogo. |
 | 6 | CSU06 - Olhar o Ranking | Um estudante tem acesso a um ranking global e de amizades baseado na sua precisão de acertos. |
 
 ## Detalhamento Essencial do Caso de uso - **Jogar e Revisar**
