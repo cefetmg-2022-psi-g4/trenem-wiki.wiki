@@ -13,7 +13,7 @@
 
 ## Detalhamento Essencial do Caso de uso - **Jogar e Revisar**
 
-> Precondições: O estudante deve estar autenticado a uma conta.
+> Precondições: O estudante deve estar autenticado em uma conta.
 
 > Fluxo normal:
 > 1. O estudante escolhe um dos modos de jogo disponíveis;
@@ -45,7 +45,7 @@
 
 ## Detalhamento Essencial do Caso de uso - **Alterar os Dados**
 
-> Precondições: O estudante deve estar autenticado a uma conta.
+> Precondições: O estudante deve estar autenticado em uma conta.
 
 > Fluxo normal:
 > 1. O Estudante entra na tela de alterar os seus dados;
@@ -61,7 +61,7 @@
 
 ## Detalhamento Essencial do Caso de uso - **Gerenciar Amizades**
 
-> Precondições: O estudante deve estar autenticado a uma conta.
+> Precondições: O estudante deve estar autenticado em uma conta.
 
 > Fluxo normal:
 > 1. O Estudante entra na tela de amizades;
@@ -75,7 +75,7 @@
 
 ## Detalhamento Essencial do Caso de uso - **Jogar o modo Versus**
 
-> Precondições: O estudante deve estar autenticado a uma conta.
+> Precondições: O estudante deve estar autenticado em uma conta.
 
 > Fluxo normal:
 > 1. O Estudante escolhe o modo de jogo Versus;
@@ -94,7 +94,7 @@
 
 ## Detalhamento Essencial do Caso de uso - **Olhar o Ranking**
 
-> Precondições: O estudante deve estar autenticado a uma conta.
+> Precondições: O estudante deve estar autenticado em uma conta.
 
 > Fluxo normal:
 > 1. O Estudante entra na tela de ranking;
