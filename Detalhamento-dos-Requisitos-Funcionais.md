@@ -22,10 +22,14 @@
 > 4. O estudante retorna a tela principal;
 
 > Extensões:
-> 1 a Caso o estudante escolhe um modo de jogo que precise de configurações dele, ele escolhe-as pela sua preferência;
-> 1 b O estudante não escolhe um jogo disponível;
-> 2 a O estudante sai do questionário e fica salvo no dispositivo as questões marcadas para quando ele voltar;
-> 4 a O estudante sai e não vê a revisão;
+
+> 1. a Caso o estudante escolhe um modo de jogo que precise de configurações dele, ele escolhe-as pela sua preferência;
+
+> 1. b O estudante não escolhe um jogo disponível;
+
+> 2. a O estudante sai do questionário e fica salvo no dispositivo as questões marcadas para quando ele voltar;
+
+> 4. a O estudante sai e não vê a revisão;
 
 ## Detalhamento Essencial do Caso de uso - **Cadastrar**
 
@@ -38,9 +42,13 @@
 > 4. O estudante é redirecionado para tela principal;
 
 > Extensões:
+
 > 1. a Se o Estudante já possuir um conta, ele poderá apenas realizar o login;
+
 > 3. a Se o email já estiver associado a outra conta, pedir outro email;
+
 > 3. b Se a senha não seguir o padrão exigido pelo aplicativo, pedir nova senha;
+
 > 3. c Se o nome de usuário já existir, pedir novo nome de usuário;
 
 ## Detalhamento Essencial do Caso de uso - **Alterar os Dados**
@@ -55,8 +63,11 @@
 > 5. O Sistema informa que as modificações foram salvas;
 
 > Extensões:
+
 > 2. a Se o Estudante quiser alterar o seu e-mail, ele deve confirmá-lo antes de salvar;
+
 > 2. b Se o Estudante quiser alterar a foto de seu perfil, ele deve realizar o upload da foto na tela de alterar os dados;
+
 > 4. a Se a senha informada é incorreta, os dados modificados não são salvos e o Estudante deve fornecer a sua senha novamente;
 
 ## Detalhamento Essencial do Caso de uso - **Gerenciar Amizades**
@@ -69,8 +80,11 @@
 > 3. O outro Estudante aceita o pedido de amizade;
 
 > Extensões:
+
 > 2. a O Estudante poderá aceitar pedido feitos a ele;
+
 > 2. b O Estudante poderá recusar pedido feitos a ele;
+
 > 3. a O outro Estudante poderá recusar o pedido; 
 
 ## Detalhamento Essencial do Caso de uso - **Jogar o modo Versus**
@@ -88,8 +102,11 @@
 
 > Extensões:
 > 4. a Há a opção de transferir a posse de dono da sala para o amigo;
+
 > 4. b O modo só será iniciado se os dois estiverem prontos;
+
 > 6. a O modo versus só terminará caso os dois finalizem a prova ou, se houver, o tempo limite for excedido;
+
 > 7. a Caso o estudante dono da sala saia da mesma, a posse é transferida para quem permanecer na sala;
 
 ## Detalhamento Essencial do Caso de uso - **Olhar o Ranking**
@@ -102,4 +119,5 @@
 > 3. O Estudante troca de ranking e vê o global.
 
 > Extensões:
+
 > 2. a Se o Estudante não tiver amigos, ele verá no Rank de Amizades apenas o nome dele;
