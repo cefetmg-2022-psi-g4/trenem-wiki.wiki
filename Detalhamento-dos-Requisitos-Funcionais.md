@@ -101,6 +101,7 @@
 > 7. Depois de terminado é possível fazer uma revanche ou sair do modo de jogo;
 
 > Extensões:
+
 > 4. a Há a opção de transferir a posse de dono da sala para o amigo;
 
 > 4. b O modo só será iniciado se os dois estiverem prontos;
