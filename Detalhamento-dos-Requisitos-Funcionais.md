@@ -1,4 +1,7 @@
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
+> ![Untitled Diagram drawio](https://user-images.githubusercontent.com/63599233/173341304-eea2aaa7-272c-494c-8e9c-02c0a5bfde94.svg)
+
+
 
 ## Descrição em Alto Nível dos Casos de Uso
 
