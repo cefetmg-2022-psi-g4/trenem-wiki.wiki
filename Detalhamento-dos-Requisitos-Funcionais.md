@@ -5,7 +5,7 @@
 | #| Código e Nome | Descrição |
 | --- | --- | --- |
 | 1 | CSU01 - Jogar e Revisar | Um estudante abre o app, inicia o jogo e revisa sua pontuação. |
-| 2 | CSU02 - Cadastrar | Um estudante cadastra uma conta no app. |
+| 2 | CSU02 - Autenticar Conta | Um estudante cadastra uma conta no app. |
 | 3 | CSU03 - Alterar os Dados | Um estudante altera seus dados da sua conta. |
 | 4 | CSU04 - Gerenciar Amizades | Um estudante realiza pedidos ou cancela amizades com outros estudantes cadastrados. |
 | 5 | CSU05 - Jogar o modo Versus | Um estudante convida um amigo a jogar contra ela de um mesmo modo de jogo. |
@@ -31,7 +31,7 @@
 
 > 4. a O estudante sai e não vê a revisão;
 
-## Detalhamento Essencial do Caso de uso - **Cadastrar**
+## Detalhamento Essencial do Caso de uso - **Autenticar Conta**
 
 > Precondições: Nenhuma.
 
