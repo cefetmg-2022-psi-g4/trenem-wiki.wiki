@@ -1,0 +1,1 @@
+![](file:///home/aluno/Downloads/classe.drawio.png)
