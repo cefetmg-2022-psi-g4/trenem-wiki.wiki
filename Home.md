@@ -19,7 +19,7 @@
 * [[Interfaces de Usuário]]
 * [[Benefícios e Limites da Solução Tecnológica]]
 
-# Especificação do Domínio e dos Requisitos da Solução Tecnológica
+## Especificação do Domínio e dos Requisitos da Solução Tecnológica
 
 * [[Detalhamento dos Protótipos e Requisitos de Interface]]
 * [[Detalhamento dos Requisitos Funcionais]]
