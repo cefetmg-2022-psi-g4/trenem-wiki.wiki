@@ -8,11 +8,6 @@
 |:-:|:-|:-|:-|:-|:-|
 | 1 | Obter uma conta | Opções para acessar uma conta entre logar ou cadastrar | Logar ou Cadastrar  | Caixa de Seleção |  Campo obrigatório.|
 
-**Comandos**
-|#| Nome | Ação |Restrições|
-|:-:|:-|:-|:-|
-| 1 |- | -|-|
-
 # Interface de usuário [Cadastro de Conta]
 
 **Leiaute sugerido**
@@ -163,8 +158,3 @@
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
 | 1 | Tipo de Rank | Opções para ver ranks entre amizade ou globais | Amigos ou Global  | Caixa de Seleção |  Campo inicialmente definido como Amigos.|
-
-**Comandos**
-|#| Nome | Ação |Restrições|
-|:-:|:-|:-|:-|
-| 1 |- | -|-|
