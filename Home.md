@@ -1,6 +1,6 @@
 # Trenem
 
-**Missão/Objetivo:** Nossa missão é ajudar os estudantes a se preparar para os vestibulares, especialmente o Enem de forma divertida e gratuita. 
+**Missão/Objetivo:** Ajudar os estudantes a se prepararem para os vestibulares, especialmente o Enem de forma divertida e gratuita. 
 
 **Integrantes:**
 * Enzo de Souza
