@@ -6,7 +6,7 @@
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
-| 1 | Obter uma conta | Opções para acessar uma conta entre logar ou cadastrar | Logar ou Cadastrar  | Caixa de Seleção |  Campo obrigatório.|
+| 1 | Obter uma conta | Opções para acessar uma conta entre acessar ou cadastrar | Acessar ou Cadastrar  | Caixa de Seleção |  Campo obrigatório.|
 
 # Interface de usuário [Cadastro de Conta]
 
@@ -43,7 +43,7 @@
 **Comandos**
 |#| Nome | Ação |Restrições|
 |:-:|:-|:-|:-|
-| 1 |Logar | Logar na conta de um projetor e redirecionar para a interface da tela inicial|Obedecer às restrições dos campos.|
+| 1 |Acessar | Acessar na conta de um projetor e redirecionar para a interface da tela inicial|Obedecer às restrições dos campos.|
 | 2 | Cancelar  | Cancela a solicitação de um projetor e limpar os campos preenchidos na interface  | Não se aplica |
 
 # Interface de usuário [Tela Principal]
