@@ -15,4 +15,4 @@
 | 1 | RNF01 - Banco de Questões  | O sistema deve ter um banco de questões de vestibulares e/ou livros didáticos para serem usados nos jogos.  |
 | 2 | RNF02 - Disponibilidade  | O sistema deve ter 99% de disponibilidade.  |
 | 3 | RNF03 - Responsividade  | O sistema deve apresentar um design responsivo nas interfaces gráficas.  |
-| 4 | RNF04 - Criptografia  | O sistema deve criptografar os dados dos usuários.  |
+| 4 | RNF04 - Criptografia  | O sistema deve criptografar a senha dos usuários.  |
