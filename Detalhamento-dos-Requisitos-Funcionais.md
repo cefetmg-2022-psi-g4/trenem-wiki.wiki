@@ -27,7 +27,7 @@
 
 > Extensões:
 
-> 1. a Caso o estudante escolhe um modo de jogo que precise de configurações dele, ele escolhe-as pela sua preferência;
+> 1. a Caso o estudante escolha um modo de jogo que precise de configurações extra, ele escolhe suas preferências de jogo;
 
 > 1. b O estudante não escolhe um jogo disponível;
 
