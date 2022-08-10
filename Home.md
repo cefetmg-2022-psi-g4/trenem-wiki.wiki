@@ -7,8 +7,8 @@
 * Gabriel Guimarães
 * Gabriel Lucas
 * Helio Antunes
-* Matheus Gaston
 * João Vitor Lopes
+* Matheus Gaston
 
 **Orientador(a):** Prof. Luciana
 
