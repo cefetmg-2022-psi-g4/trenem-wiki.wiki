@@ -6,7 +6,7 @@
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
-| 1 | Obter uma conta | Opções para acessar uma conta entre logar ou cadastrar | Logar ou Cadastrar  | Radio Button |  Campo obrigatório.|
+| 1 | Obter uma conta | Opções para acessar uma conta entre logar ou cadastrar | Logar ou Cadastrar  | Caixa de Seleção |  Campo obrigatório.|
 
 **Comandos**
 |#| Nome | Ação |Restrições|
@@ -91,7 +91,7 @@
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
-| 1 | Respostas | Opções das respostas de múltipla questão. | Opções disponíveis  | Radio Button |  Campo obrigatório.|
+| 1 | Respostas | Opções das respostas de múltipla questão. | Opções disponíveis  | Caixa de Seleção |  Campo obrigatório.|
 
 **Comandos**
 |#| Nome | Ação |Restrições|
@@ -162,7 +162,7 @@
 **Campos**
 |#| Nome | Descrição | Valores válidos | Tipo |Restrições|
 |:-:|:-|:-|:-|:-|:-|
-| 1 | Tipo de Rank | Opções para ver ranks entre amizade ou globais | Amigos ou Global  | Radio Button |  Campo inicialmente definido como Amigos.|
+| 1 | Tipo de Rank | Opções para ver ranks entre amizade ou globais | Amigos ou Global  | Caixa de Seleção |  Campo inicialmente definido como Amigos.|
 
 **Comandos**
 |#| Nome | Ação |Restrições|
