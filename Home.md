@@ -24,7 +24,6 @@
 * [[Detalhamento dos Protótipos e Requisitos de Interface]]
 * [[Detalhamento dos Requisitos Funcionais]]
 * [[Detalhamento dos Requisitos Não-Funcionais]]
-* [[Classes de Dominio do Sistema]]
 
 ## Projeto Detalhado
 
