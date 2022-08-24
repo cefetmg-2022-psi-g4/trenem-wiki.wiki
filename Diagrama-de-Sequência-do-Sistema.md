@@ -1,4 +1,4 @@
-## Diagrama de Sequência - [Jogar e Revisar]
+## Diagrama de Sequência - Jogar e Revisar
 
 ### Fluxo Principal
 
