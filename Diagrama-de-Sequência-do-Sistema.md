@@ -6,4 +6,4 @@
 
 ### Extensões
 
-[Adicionar imagem do diagrama]
+![sequencia drawio](https://user-images.githubusercontent.com/69865140/186492412-50f06e9d-449a-4646-8010-6eaa0cf0f15b.png)
