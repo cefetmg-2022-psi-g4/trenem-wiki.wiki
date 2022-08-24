@@ -5,5 +5,11 @@
 ![Diagrama sem nome drawio](https://user-images.githubusercontent.com/69865140/186490168-621d4100-bdc7-4162-8237-0fa8f3d1ef17.png)
 
 ### Extensões
+#### 1A
 
-![sequencia drawio](https://user-images.githubusercontent.com/69865140/186492412-50f06e9d-449a-4646-8010-6eaa0cf0f15b.png)
+![sequencia drawio (1)](https://user-images.githubusercontent.com/69865140/186492777-b40b763a-06a7-438b-9039-233ea3a231b0.png)
+
+#### 4A
+
+![sequencia drawio (2)](https://user-images.githubusercontent.com/69865140/186493380-22b84110-3a41-479f-8057-55fdad1fcb0e.png)
+
